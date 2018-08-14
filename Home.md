@@ -8,7 +8,16 @@ The goal of this project is to automate the process of testing ERT's (electrical
 
 The Fluke 7341 is a compact constant temperature bath used for temperature calibration to produce a stable temperature across a temperature range of -40°C to 150°C. Communication with the Fluke 7341 is established via an rs232 serial port on the back of the instrument. The complete command set can be found in the instrument [user manual](https://eu.flukecal.com/literature/product-manuals/6331732173417381-users-guides). 
 
-### Fluke 7341 Serial Port configuration 
+### Fluke 7341 Serial Port Parameters 
+**Baud rate:** 2400
+
+**Data bits:** 8 
+
+**Stop bits:** 1 
+
+**Parity:** None
+
+**Flow control:** RTS/CTS
 
 ## ISOTECH microK & ISOTECH microsKanner
 
