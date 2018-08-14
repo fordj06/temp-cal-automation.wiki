@@ -21,6 +21,8 @@ The Fluke 7341 is a compact constant temperature bath used for temperature calib
 
 
 ### Relevant Commands 
+**Note:** A terminating CR is implied for all commands. 
+
 Read current temperature set point: `s`
 
 Set current temperature set point: `s=n` for example, `s=-30` wil set the current set point to -30°C
@@ -31,6 +33,11 @@ Read vernier: `v`
 
 Set vernier: `v=n` for example, `v=0.00180`
 
+Read bath temperature: `t`
+
+**Note:** This will return the value of the baths internal temperature sensor and is not to be treated as an accurate value. However this value may be of some use for error checking. 
+
+Read temperature units: `u`. By default this value should be Celsius but should be checked at the beginning of the program to prevent errors.
 
 
 ## ISOTECH microK & ISOTECH microsKanner
