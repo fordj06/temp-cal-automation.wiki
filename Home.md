@@ -19,6 +19,20 @@ The Fluke 7341 is a compact constant temperature bath used for temperature calib
 
 **Flow control:** RTS/CTS
 
+
+### Relevant Commands 
+Read current temperature set point: `s`
+
+Set current temperature set point: `s=n` for example, `s=-30` wil set the current set point to -30°C
+
+**Note:** When setting the set point remember to make corrections for set point error.
+
+Read vernier: `v`
+
+Set vernier: `v=n` for example, `v=0.00180`
+
+
+
 ## ISOTECH microK & ISOTECH microsKanner
 
  
