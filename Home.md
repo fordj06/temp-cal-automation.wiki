@@ -39,6 +39,12 @@ Read bath temperature: `t`
 
 Read temperature units: `u`. By default this value should be Celsius but should be checked at the beginning of the program to prevent errors.
 
+Set temperature units to Celsius: `u=c`  
+
+By default the serial controller of the bath will immediately begin transmitting temperature readings continuously. This is not required for our use case. To turn off the continuous serial output enter: `sa=0`. We also need to set the serial duplex mode to half duplex. The command to do this is: `du=h`.
+
+This should be all the commands required for this particular application. The full command set can be found in the user manual. 
+
 
 ## ISOTECH microK & ISOTECH microsKanner
 
