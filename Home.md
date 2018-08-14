@@ -1,14 +1,16 @@
 # ERT Temperature Sensor Calibration Automation
 
-### Project Introduction
+## Project Introduction
 
 The goal of this project is to automate the process of testing ERT's (electrical resistance thermometers). The instruments used for testing are the Fluke 7341 temperature bath, a ISOTECH microK precision bridge, and a ISOTECH microsKanner multiplexer. There is no commercial off the shelf solution suitable for this task so it is necessary to produce our own. The language chosen to write this piece of software is Python 3.6 due to its compatibility and the availability of quality modules for interfacing with serial devices. 
 
-### Fluke 7341 
+## Fluke 7341 
 
-The Fluke 7341 is a compact constant temperature bath used for temperature calibration to produce a stable temperature across a temperature range of -40°C to 150°C. 
+The Fluke 7341 is a compact constant temperature bath used for temperature calibration to produce a stable temperature across a temperature range of -40°C to 150°C. Communication with the Fluke 7341 is established via an rs232 serial port on the back of the instrument. The complete command set can be found in the instrument [user manual](https://eu.flukecal.com/literature/product-manuals/6331732173417381-users-guides). 
 
-### ISOTECH microK & ISOTECH microsKanner
+### Fluke 7341 Serial Port configuration 
+
+## ISOTECH microK & ISOTECH microsKanner
 
  
 
